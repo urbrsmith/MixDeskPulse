@@ -1,6 +1,6 @@
 # MixDesk Pulse
 
-[Download the standalone ZIP for v1.0.0](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/MixDeskPulse-1.0.0-windows-x64.zip) · The installer is withheld following a Microsoft Defender detection. [Details](https://github.com/urbrsmith/MixDeskPulse/releases/tag/v1.0.0)
+**Windows x64 · v1.0.0**　[Installer](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/MixDeskPulse-1.0.0-Setup.exe) · [Standalone ZIP](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/MixDeskPulse-1.0.0-windows-x64.zip) · [SHA-256](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/SHA256SUMS.txt) · [Release notes](https://github.com/urbrsmith/MixDeskPulse/releases/tag/v1.0.0)
 
 [日本語](README.md) · English
 
