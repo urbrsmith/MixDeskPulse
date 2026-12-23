@@ -1,0 +1,48 @@
+#pragma code_page(65001)
+
+// 実行ファイルとトレイで同じアイコンを利用する。
+1 ICON "MixDeskPulse.ico"
+
+// --------------------
+// 確認と詳細表示で共用する。操作に不要なボタンは初期化時に取り除く。
+// DS_MODALFRAME | DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+101 DIALOGEX 0, 0, 300, 120
+STYLE 0x80C800C0
+CAPTION "MixDesk Pulse"
+FONT 10, "Meiryo UI"
+BEGIN
+    LTEXT "", 100, 8, 8, 280, 70, 0x80
+    CONTROL "いいえ", 7, "BUTTON", 0x5001000B, 236, 92, 54, 19
+    CONTROL "はい", 6, "BUTTON", 0x5001000B, 174, 92, 54, 19
+
+    // 一括調整の対象範囲と調整方式は、選択中の状態を保持したまま切り替える。
+    CONTROL "", 201, "BUTTON", 0x4001000B, 8, 68, 120, 19
+    CONTROL "", 202, "BUTTON", 0x4001000B, 135, 68, 155, 19
+    CONTROL "", 203, "BUTTON", 0x4001000B, 8, 8, 120, 19
+    CONTROL "", 204, "BUTTON", 0x4001000B, 135, 8, 155, 19
+END
+
+// エクスプローラーの詳細とタスクマネージャーでも正式名称を表示する。
+1 VERSIONINFO
+FILEVERSION APP_VERSION_NUM
+PRODUCTVERSION APP_VERSION_NUM
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "MixDesk Pulse"
+            VALUE "FileVersion", APP_VERSION_STR
+            VALUE "InternalName", "MixDeskPulse"
+            VALUE "OriginalFilename", "MixDeskPulse.exe"
+            VALUE "ProductName", "MixDesk Pulse"
+            VALUE "ProductVersion", APP_VERSION_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
