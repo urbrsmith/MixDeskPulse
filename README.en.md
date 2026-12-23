@@ -1,5 +1,7 @@
 # MixDesk Pulse
 
+[Download the standalone ZIP for v1.0.0](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/MixDeskPulse-1.0.0-windows-x64.zip) · The installer is withheld following a Microsoft Defender detection. [Details](https://github.com/urbrsmith/MixDeskPulse/releases/tag/v1.0.0)
+
 [日本語](README.md) · English
 
 A Windows x64 tray mixer for per-app volume control. See which apps are playing, where the sound goes, and how loud each session is. Built with Rust and Windows Core Audio.

@@ -1,5 +1,7 @@
 # MixDesk Pulse
 
+[v1.0.0 の単体版 ZIP をダウンロード](https://github.com/urbrsmith/MixDeskPulse/releases/download/v1.0.0/MixDeskPulse-1.0.0-windows-x64.zip) · インストーラーは Microsoft Defender による検出のため配布を保留しています。[詳細](https://github.com/urbrsmith/MixDeskPulse/releases/tag/v1.0.0)
+
 日本語 · [English](README.en.md)
 
 Windows x64 向けの常駐型音量ミキサーです。アプリごとに音量を調整し、音が出ているアプリと出力先をひと目で確認できます。Rust と Windows Core Audio で動作します。
